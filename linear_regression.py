@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 """
 linear_regression.py
 ---------------------
