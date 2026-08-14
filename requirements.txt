@@ -1,0 +1,10 @@
+# This project intentionally uses only Python's standard library (the
+# built-in `csv` module) so that every step of the machine learning
+# process is visible in linear_regression.py, with no external library
+# doing the work behind the scenes.
+#
+# No packages need to be installed to run this project.
+#
+# If you'd like to compare this from-scratch version against a
+# production-grade implementation, you can optionally install:
+# scikit-learn==1.5.1
